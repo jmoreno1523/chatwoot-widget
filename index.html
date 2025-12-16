@@ -1,13 +1,40 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>chatwoot-widget</title>
+    <title>Mi App</title>
+
+    <!-- AMAZON CONNECT CHAT WIDGET -->
+    <script type="text/javascript">
+      (function(w, d, x, id){
+        s=d.createElement('script');
+        s.src='https://pruebainst.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+        s.async=1;
+        s.id=id;
+        d.getElementsByTagName('head')[0].appendChild(s);
+        w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+      })(window, document, 'amazon_connect', 'abf5743f-6fb0-424f-8f7f-024b25f23cf8');
+
+      amazon_connect('styles', {
+        iconType: 'CHAT',
+        openChat: { color: '#ffffff', backgroundColor: '#123456' },
+        closeChat: { color: '#ffffff', backgroundColor: '#123456'}
+      });
+
+      amazon_connect('snippetId', 'TU_SNIPPET_ID_AQUI');
+
+      amazon_connect('supportedMessagingContentTypes', [
+        'text/plain',
+        'text/markdown',
+        'application/vnd.amazonaws.connect.message.interactive',
+        'application/vnd.amazonaws.connect.message.interactive.response'
+      ]);
+    </script>
+
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+

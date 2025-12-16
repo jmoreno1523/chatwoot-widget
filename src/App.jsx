@@ -1,10 +1,8 @@
-import ChatwootWidget from "./ChatwootWidget";
-
 function App() {
   return (
     <>
-      <h1>Widget con Chatwoot</h1>
-      <ChatwootWidget />
+      <h1>Widget Connect</h1>
+      
     </>
   );
 }
